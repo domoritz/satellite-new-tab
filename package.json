@@ -11,7 +11,7 @@
     "@types/d3-time-format": "^4.0.3",
     "@typescript-eslint/eslint-plugin": "^8.63.0",
     "@typescript-eslint/parser": "^8.63.0",
-    "eslint": "^8.57.1",
+    "eslint": "^10.16.0",
     "terser": "^5.51.4",
     "typescript": "^6.0.2",
     "vite": "^6.4.5",

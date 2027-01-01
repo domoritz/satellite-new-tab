@@ -4,7 +4,7 @@
   "description": "Experience the latest image of Earth from a satellite every time you open a new tab in Chrome or Firefox.",
   "main": "bundle.js",
   "dependencies": {
-    "d3-time-format": "^4.1.0",
+    "d3-time-format": "^4.1.1",
     "webextension-polyfill": "^0.12.0"
   },
   "devDependencies": {
